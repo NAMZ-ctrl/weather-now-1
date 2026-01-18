@@ -1,0 +1,41 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-neutral-900: hsl(243, 96%, 9%);
+  --color-neutral-800: hsl(243, 27%, 20%);
+  --color-neutral-700: hsl(243, 23%, 24%);
+  --color-neutral-600: hsl(243, 23%, 30%);
+  --color-neutral-300: hsl(240, 6%, 70%);
+  --color-neutral-200: hsl(250, 6%, 84%);
+  --color-neutral-0: hsl(0, 0%, 100%);
+  --color-orange-500: hsl(28, 100%, 52%);
+  --color-blue-500: hsl(233, 67%, 56%);
+  --color-blue-700: hsl(248, 70%, 36%);
+  --color-body-color: hsl(230, 35%, 8%);
+
+  --color-light-white: #fffafa;
+  --color-light-smallbox: #c0c9e7;
+  --color-light-tallbox: #ced7f8;
+  --color-light-somebox: #d9d9ed;
+
+  --animate-fadeInUp: fadeinup 0.5s ease-in-out;
+  --animate-fadeInUp1: fadeinup 0.5s ease-in-out 0.4s forwards;
+  --animate-fadeInUp2: fadeinup 0.5s ease-in-out forwards;
+
+  --font-grotesque: "Bricolage Grotesque", sans-serif;
+
+  @keyframes fadeinup {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
